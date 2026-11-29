@@ -123,7 +123,6 @@ Com base no teste, posicione-se sobre a estratégia de uso do cupom em 2027. Def
 | **Apresentação executiva** | PPT ou HTML | **Um slide por questão**, em linguagem de negócio. Capa e fechamento à parte. É o material que você usaria com os três interlocutores da seção 1 |
 | **Declaração de uso de IA** | Até 1 página, no relatório ou separada | Não entra na apresentação. Ver seção 5 |
 
-**Prazo:** 7 dias corridos a partir do recebimento.
 **Apresentação ao vivo:** 40 minutos (20 de apresentação + 20 de discussão), agendada após a entrega.
 
 Se algo no enunciado estiver ambíguo, assuma uma premissa, declare-a no relatório e siga.
